@@ -2,9 +2,9 @@
 
 This is a **custom primary-plus-coauthor ranking**, not GitHub Insights or the REST contributors ranking.
 
-Generated: 2026-11-29T13:51:18Z
+Generated: 2026-11-30T16:12:54Z
 
-Source: [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent), default branch `main`, pinned commit [`0e389af6fa8095b2da4e2e948271154f8eced678`](https://github.com/NousResearch/hermes-agent/commit/0e389af6fa8095b2da4e2e948271154f8eced678).
+Source: [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent), default branch `main`, pinned commit [`3262199066ca1137896b3f09aca5bf8ff919e8d7`](https://github.com/NousResearch/hermes-agent/commit/3262199066ca1137896b3f09aca5bf8ff919e8d7).
 
 **Author attribution is incomplete for 3 commits.** Verified totals are lower bounds; unknown contributions have not been assigned to anyone or treated as zero. Complete-count and rank bounds are shown below.
 
@@ -23,13 +23,13 @@ References: [GitHub Commit.authors and history](https://docs.github.com/en/graph
 
 ## Completeness and attribution
 
-- Completed history pages: 781; declared history total: 78,038; independent Git ancestry: 78,038 commits.
-- Resolved author records: 78,035; unresolved commit objects: 3. Their disjoint SHA sets exactly cover all 78,038 reachable commits.
-- Initial GraphQL history: 78,035 unique commits; duplicate history rows: 3; resolved by direct SHA queries: 0.
-- Among resolved commits only: at least one linked account on 76,492; no linked account on 1,543. Unresolved commit objects are not included in either figure.
-- Among resolved commits only: any unlinked author on 2,048; unlinked author entries: 2,071.
-- Linked account-commit credits: 82,697; accounts: 5,788. A commit credited to multiple accounts contributes once to each account.
-- GraphQL requests: 788; reported query cost: 788; remaining rate-limit points: 4418.
+- Completed history pages: 783; declared history total: 78,206; independent Git ancestry: 78,206 commits.
+- Resolved author records: 78,203; unresolved commit objects: 3. Their disjoint SHA sets exactly cover all 78,206 reachable commits.
+- Initial GraphQL history: 78,203 unique commits; duplicate history rows: 3; resolved by direct SHA queries: 0.
+- Among resolved commits only: at least one linked account on 76,638; no linked account on 1,565. Unresolved commit objects are not included in either figure.
+- Among resolved commits only: any unlinked author on 2,071; unlinked author entries: 2,094.
+- Linked account-commit credits: 82,854; accounts: 5,795. A commit credited to multiple accounts contributes once to each account.
+- GraphQL requests: 790; reported query cost: 790; remaining rate-limit points: 4403.
 
 ## Uncertainty bounds
 
@@ -53,15 +53,15 @@ Rows are ordered by verified totals and include positions 5–20 where present. 
 
 | Known-credit position | Complete rank | Account | Verified primary | Verified coauthor-only | Complete total |
 | ---: | ---: | --- | ---: | ---: | ---: |
-| 1 | #1 | [teknium1](https://github.com/teknium1) | 30,603 | 96 | 30,699–30,702 |
+| 1 | #1 | [teknium1](https://github.com/teknium1) | 30,660 | 96 | 30,756–30,759 |
 | 2 | #2 | [kshitijk4poor](https://github.com/kshitijk4poor) | 5,923 | 67 | 5,990–5,993 |
 | 3 | #3 | [OutThisLife](https://github.com/OutThisLife) | 4,582 | 31 | 4,613–4,616 |
 | 4 | #4 | [ethernet8023](https://github.com/ethernet8023) | 2,404 | 4 | 2,408–2,411 |
 | 5 | #5 | [c2h5oh](https://github.com/c2h5oh) | 1,925 | 0 | 1,925–1,928 |
-| 6 | #6 | [claude](https://github.com/claude) | 32 | 1,582 | 1,614–1,617 |
+| 6 | #6 | [claude](https://github.com/claude) | 32 | 1,583 | 1,615–1,618 |
 | 7 | #7 | [unsupportedpastels](https://github.com/unsupportedpastels) | 1,554 | 53 | 1,607–1,610 |
-| 8 | #8 | [BearHuddleston](https://github.com/BearHuddleston) | 767 | 562 | 1,329–1,332 |
-| 9 | #9 | [alt-glitch](https://github.com/alt-glitch) | 1,314 | 9 | 1,323–1,326 |
+| 8 | #8 | [BearHuddleston](https://github.com/BearHuddleston) | 819 | 563 | 1,382–1,385 |
+| 9 | #9 | [alt-glitch](https://github.com/alt-glitch) | 1,351 | 9 | 1,360–1,363 |
 | 10 | #10 | [liuhao1024](https://github.com/liuhao1024) | 661 | 145 | 806–809 |
 | 11 | #11 | [yoniebans](https://github.com/yoniebans) | 700 | 5 | 705–708 |
 | 12 | #12 | [benbarclay](https://github.com/benbarclay) | 666 | 18 | 684–687 |
@@ -142,14 +142,14 @@ Rows are ordered by verified totals and include positions 5–20 where present. 
 | 87 | #82–90 | [srojk34](https://github.com/srojk34) | 43 | 2 | 45–48 |
 | 88 | #82–90 | [Teknium](https://github.com/Teknium) | 18 | 27 | 45–48 |
 | 89 | #82–90 | [YAN-XBT](https://github.com/YAN-XBT) | 45 | 0 | 45–48 |
-| 90 | #83–93 | [Frowtek](https://github.com/Frowtek) | 41 | 3 | 44–47 |
-| 91 | #86–98 | [kouyichi](https://github.com/kouyichi) | 38 | 4 | 42–45 |
-| 92 | #86–98 | [ooiuuii](https://github.com/ooiuuii) | 37 | 5 | 42–45 |
-| 93 | #86–98 | [tuancookiez-hub](https://github.com/tuancookiez-hub) | 38 | 4 | 42–45 |
-| 94 | #90–100 | [abundantbeing](https://github.com/abundantbeing) | 39 | 2 | 41–44 |
-| 95 | #90–100 | [soyelmismo](https://github.com/soyelmismo) | 41 | 0 | 41–44 |
-| 96 | #90–100 | [wesleysimplicio](https://github.com/wesleysimplicio) | 40 | 1 | 41–44 |
-| 97 | #91–103 | [GottZ](https://github.com/GottZ) | 38 | 2 | 40–43 |
+| 90 | #83–94 | [Frowtek](https://github.com/Frowtek) | 41 | 3 | 44–47 |
+| 91 | #86–98 | [GottZ](https://github.com/GottZ) | 40 | 2 | 42–45 |
+| 92 | #86–98 | [kouyichi](https://github.com/kouyichi) | 38 | 4 | 42–45 |
+| 93 | #86–98 | [ooiuuii](https://github.com/ooiuuii) | 37 | 5 | 42–45 |
+| 94 | #86–98 | [tuancookiez-hub](https://github.com/tuancookiez-hub) | 38 | 4 | 42–45 |
+| 95 | #90–100 | [abundantbeing](https://github.com/abundantbeing) | 39 | 2 | 41–44 |
+| 96 | #90–100 | [soyelmismo](https://github.com/soyelmismo) | 41 | 0 | 41–44 |
+| 97 | #90–100 | [wesleysimplicio](https://github.com/wesleysimplicio) | 40 | 1 | 41–44 |
 | 98 | #91–103 | [jackulau](https://github.com/jackulau) | 36 | 4 | 40–43 |
 | 99 | #91–106 | [mnajafian-nv](https://github.com/mnajafian-nv) | 38 | 1 | 39–42 |
 | 100 | #91–106 | [Rafa-Ross](https://github.com/Rafa-Ross) | 19 | 20 | 39–42 |
