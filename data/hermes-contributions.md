@@ -2,9 +2,9 @@
 
 This is a **custom primary-plus-coauthor ranking**, not GitHub Insights or the REST contributors ranking.
 
-Generated: 2026-12-05T13:49:05Z
+Generated: 2026-12-06T14:01:18Z
 
-Source: [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent), default branch `main`, pinned commit [`5578674c9566af37fb24e190cfc236aa2579abb2`](https://github.com/NousResearch/hermes-agent/commit/5578674c9566af37fb24e190cfc236aa2579abb2).
+Source: [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent), default branch `main`, pinned commit [`cb6f2f5c0ec704116d9d4477594e8a3f2532507b`](https://github.com/NousResearch/hermes-agent/commit/cb6f2f5c0ec704116d9d4477594e8a3f2532507b).
 
 **Author attribution is incomplete for 3 commits.** Verified totals are lower bounds; unknown contributions have not been assigned to anyone or treated as zero. Complete-count and rank bounds are shown below.
 
@@ -23,13 +23,13 @@ References: [GitHub Commit.authors and history](https://docs.github.com/en/graph
 
 ## Completeness and attribution
 
-- Completed history pages: 826; declared history total: 82,573; independent Git ancestry: 82,573 commits.
-- Resolved author records: 82,570; unresolved commit objects: 3. Their disjoint SHA sets exactly cover all 82,573 reachable commits.
-- Initial GraphQL history: 82,570 unique commits; duplicate history rows: 3; resolved by direct SHA queries: 0.
-- Among resolved commits only: at least one linked account on 80,976; no linked account on 1,594. Unresolved commit objects are not included in either figure.
-- Among resolved commits only: any unlinked author on 2,109; unlinked author entries: 2,132.
-- Linked account-commit credits: 87,815; accounts: 6,085. A commit credited to multiple accounts contributes once to each account.
-- GraphQL requests: 833; reported query cost: 833; remaining rate-limit points: 4801.
+- Completed history pages: 832; declared history total: 83,115; independent Git ancestry: 83,115 commits.
+- Resolved author records: 83,112; unresolved commit objects: 3. Their disjoint SHA sets exactly cover all 83,115 reachable commits.
+- Initial GraphQL history: 83,112 unique commits; duplicate history rows: 3; resolved by direct SHA queries: 0.
+- Among resolved commits only: at least one linked account on 81,518; no linked account on 1,594. Unresolved commit objects are not included in either figure.
+- Among resolved commits only: any unlinked author on 2,110; unlinked author entries: 2,133.
+- Linked account-commit credits: 88,367; accounts: 6,092. A commit credited to multiple accounts contributes once to each account.
+- GraphQL requests: 839; reported query cost: 839; remaining rate-limit points: 4365.
 
 ## Uncertainty bounds
 
@@ -53,20 +53,20 @@ Rows are ordered by verified totals and include positions 5–20 where present. 
 
 | Known-credit position | Complete rank | Account | Verified primary | Verified coauthor-only | Complete total |
 | ---: | ---: | --- | ---: | ---: | ---: |
-| 1 | #1 | [teknium1](https://github.com/teknium1) | 32,114 | 99 | 32,213–32,216 |
-| 2 | #2 | [kshitijk4poor](https://github.com/kshitijk4poor) | 6,150 | 68 | 6,218–6,221 |
+| 1 | #1 | [teknium1](https://github.com/teknium1) | 32,192 | 100 | 32,292–32,295 |
+| 2 | #2 | [kshitijk4poor](https://github.com/kshitijk4poor) | 6,197 | 69 | 6,266–6,269 |
 | 3 | #3 | [OutThisLife](https://github.com/OutThisLife) | 4,589 | 36 | 4,625–4,628 |
 | 4 | #4 | [ethernet8023](https://github.com/ethernet8023) | 2,404 | 4 | 2,408–2,411 |
-| 5 | #5 | [c2h5oh](https://github.com/c2h5oh) | 2,032 | 10 | 2,042–2,045 |
-| 6 | #6 | [claude](https://github.com/claude) | 35 | 1,998 | 2,033–2,036 |
-| 7 | #7 | [BearHuddleston](https://github.com/BearHuddleston) | 1,215 | 583 | 1,798–1,801 |
-| 8 | #8 | [unsupportedpastels](https://github.com/unsupportedpastels) | 1,734 | 56 | 1,790–1,793 |
+| 5 | #5 | [BearHuddleston](https://github.com/BearHuddleston) | 1,536 | 583 | 2,119–2,122 |
+| 6 | #6 | [c2h5oh](https://github.com/c2h5oh) | 2,069 | 10 | 2,079–2,082 |
+| 7 | #7 | [claude](https://github.com/claude) | 35 | 1,998 | 2,033–2,036 |
+| 8 | #8 | [unsupportedpastels](https://github.com/unsupportedpastels) | 1,752 | 57 | 1,809–1,812 |
 | 9 | #9 | [alt-glitch](https://github.com/alt-glitch) | 1,495 | 9 | 1,504–1,507 |
 | 10 | #10 | [liuhao1024](https://github.com/liuhao1024) | 695 | 167 | 862–865 |
 | 11 | #11 | [yoniebans](https://github.com/yoniebans) | 709 | 5 | 714–717 |
 | 12 | #12 | [benbarclay](https://github.com/benbarclay) | 682 | 19 | 701–704 |
-| 13 | #13 | [ghgoodreau](https://github.com/ghgoodreau) | 676 | 1 | 677–680 |
-| 14 | #14 | [jquesnelle](https://github.com/jquesnelle) | 583 | 7 | 590–593 |
+| 13 | #13 | [ghgoodreau](https://github.com/ghgoodreau) | 695 | 2 | 697–700 |
+| 14 | #14 | [jquesnelle](https://github.com/jquesnelle) | 585 | 7 | 592–595 |
 | 15 | #15 | [austinpickett](https://github.com/austinpickett) | 511 | 13 | 524–527 |
 | 16 | #16 | [github-actions[bot]](https://github.com/github-actions[bot]) | 12 | 438 | 450–453 |
 | 17 | #17 | [helix4u](https://github.com/helix4u) | 424 | 22 | 446–449 |
@@ -74,13 +74,13 @@ Rows are ordered by verified totals and include positions 5–20 where present. 
 | 19 | #18–19 | [KoNit-K](https://github.com/KoNit-K) | 329 | 107 | 436–439 |
 | 20 | #20 | [JoaoMarcos44](https://github.com/JoaoMarcos44) | 331 | 94 | 425–428 |
 | 21 | #21 | [hermes-seaeye[bot]](https://github.com/hermes-seaeye[bot]) | 401 | 1 | 402–405 |
-| 22 | #22 | [xxxigm](https://github.com/xxxigm) | 322 | 38 | 360–363 |
+| 22 | #22 | [xxxigm](https://github.com/xxxigm) | 324 | 38 | 362–365 |
 | 23 | #23 | [jonpol01](https://github.com/jonpol01) | 292 | 32 | 324–327 |
 | 24 | #24 | [victor-kyriazakos](https://github.com/victor-kyriazakos) | 271 | 8 | 279–282 |
 | 25 | #24–25 | [Adolanium](https://github.com/Adolanium) | 267 | 9 | 276–279 |
 | 26 | #25–26 | [erosika](https://github.com/erosika) | 267 | 6 | 273–276 |
 | 27 | #27 | [dokterdok](https://github.com/dokterdok) | 238 | 19 | 257–260 |
-| 28 | #28 | [kvnloo](https://github.com/kvnloo) | 208 | 44 | 252–255 |
+| 28 | #28 | [kvnloo](https://github.com/kvnloo) | 208 | 45 | 253–256 |
 | 29 | #29 | [100yenadmin](https://github.com/100yenadmin) | 219 | 6 | 225–228 |
 | 30 | #30–31 | [0xbyt4](https://github.com/0xbyt4) | 203 | 12 | 215–218 |
 | 31 | #30–31 | [cursoragent](https://github.com/cursoragent) | 42 | 171 | 213–216 |
@@ -129,21 +129,21 @@ Rows are ordered by verified totals and include positions 5–20 where present. 
 | 74 | #69–80 | [frizikk](https://github.com/frizikk) | 47 | 6 | 53–56 |
 | 75 | #69–80 | [jarrett-del](https://github.com/jarrett-del) | 53 | 0 | 53–56 |
 | 76 | #69–80 | [nftpoetrist](https://github.com/nftpoetrist) | 46 | 7 | 53–56 |
-| 77 | #69–82 | [bbednarski9](https://github.com/bbednarski9) | 52 | 0 | 52–55 |
-| 78 | #69–82 | [Christopher-Schulze](https://github.com/Christopher-Schulze) | 45 | 7 | 52–55 |
-| 79 | #69–85 | [entropidelic](https://github.com/entropidelic) | 51 | 0 | 51–54 |
-| 80 | #69–85 | [olric3015](https://github.com/olric3015) | 51 | 0 | 51–54 |
-| 81 | #73–87 | [pierrenode](https://github.com/pierrenode) | 39 | 11 | 50–53 |
-| 82 | #73–87 | [whyyagswhy](https://github.com/whyyagswhy) | 36 | 14 | 50–53 |
-| 83 | #77–87 | [rewbs](https://github.com/rewbs) | 48 | 1 | 49–52 |
-| 84 | #77–87 | [rob-maron](https://github.com/rob-maron) | 48 | 1 | 49–52 |
-| 85 | #77–87 | [sprmn24](https://github.com/sprmn24) | 42 | 7 | 49–52 |
-| 86 | #79–89 | [embwl0x](https://github.com/embwl0x) | 43 | 5 | 48–51 |
-| 87 | #79–89 | [kouyichi](https://github.com/kouyichi) | 43 | 5 | 48–51 |
-| 88 | #83–94 | [IAvecilla](https://github.com/IAvecilla) | 44 | 2 | 46–49 |
-| 89 | #83–94 | [srojk34](https://github.com/srojk34) | 44 | 2 | 46–49 |
-| 90 | #86–95 | [Teknium](https://github.com/Teknium) | 18 | 27 | 45–48 |
-| 91 | #86–95 | [YAN-XBT](https://github.com/YAN-XBT) | 45 | 0 | 45–48 |
+| 77 | #69–83 | [bbednarski9](https://github.com/bbednarski9) | 52 | 0 | 52–55 |
+| 78 | #69–83 | [Christopher-Schulze](https://github.com/Christopher-Schulze) | 45 | 7 | 52–55 |
+| 79 | #69–86 | [entropidelic](https://github.com/entropidelic) | 51 | 0 | 51–54 |
+| 80 | #69–86 | [olric3015](https://github.com/olric3015) | 51 | 0 | 51–54 |
+| 81 | #73–87 | [kouyichi](https://github.com/kouyichi) | 44 | 6 | 50–53 |
+| 82 | #73–87 | [pierrenode](https://github.com/pierrenode) | 39 | 11 | 50–53 |
+| 83 | #73–87 | [whyyagswhy](https://github.com/whyyagswhy) | 36 | 14 | 50–53 |
+| 84 | #77–87 | [rewbs](https://github.com/rewbs) | 48 | 1 | 49–52 |
+| 85 | #77–87 | [rob-maron](https://github.com/rob-maron) | 48 | 1 | 49–52 |
+| 86 | #77–87 | [sprmn24](https://github.com/sprmn24) | 42 | 7 | 49–52 |
+| 87 | #79–89 | [embwl0x](https://github.com/embwl0x) | 43 | 5 | 48–51 |
+| 88 | #84–94 | [IAvecilla](https://github.com/IAvecilla) | 44 | 2 | 46–49 |
+| 89 | #84–94 | [srojk34](https://github.com/srojk34) | 44 | 2 | 46–49 |
+| 90 | #87–95 | [Teknium](https://github.com/Teknium) | 18 | 27 | 45–48 |
+| 91 | #87–95 | [YAN-XBT](https://github.com/YAN-XBT) | 45 | 0 | 45–48 |
 | 92 | #88–97 | [Frowtek](https://github.com/Frowtek) | 41 | 3 | 44–47 |
 | 93 | #88–97 | [GottZ](https://github.com/GottZ) | 42 | 2 | 44–47 |
 | 94 | #88–97 | [ooiuuii](https://github.com/ooiuuii) | 39 | 5 | 44–47 |
